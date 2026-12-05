@@ -22,7 +22,7 @@ GitHub Profile Finder is a Python command-line application that retrieves GitHub
 2. Install the required library:
 
 ```bash
-python -m pip install requests
+python -m pip install -r requirements.txt
 ```
 
 ## How to Run
